@@ -134,4 +134,4 @@ Catatan: ulasan Play Store terus bertambah, jadi menjalankan ulang scraper akan 
 
 ## Penulis
 
-*[Nama kamu]* · [LinkedIn](#) · [GitHub](#)
+**Ishaq Lutfi** · [LinkedIn](https://www.linkedin.com/in/ishaq-lutfi-jamaluddin-anwar-7b89802a3) · [GitHub](https://github.com/ishaq-lutfi)
