@@ -1,0 +1,240 @@
+{
+  "label": "dari rating: 1-2 negatif, 4-5 positif (rating 3 tidak dipakai melatih)",
+  "pembagian_data": "GroupShuffleSplit 80/20 per isi teks, seed 42",
+  "jumlah_latih": 15352,
+  "jumlah_uji": 3311,
+  "perbandingan_model": {
+    "baseline (tebak kelas terbanyak)": {
+      "f1_macro": 0.368
+    },
+    "Naive Bayes": {
+      "f1_macro": 0.887,
+      "roc_auc": 0.943
+    },
+    "Logistic Regression": {
+      "f1_macro": 0.899,
+      "roc_auc": 0.952
+    }
+  },
+  "logistic_regression": {
+    "precision_negatif": 0.835,
+    "recall_negatif": 0.947,
+    "f1_negatif": 0.887,
+    "f1_positif": 0.91,
+    "akurasi": 0.9,
+    "confusion_matrix [[pos->pos, pos->neg], [neg->pos, neg->neg]]": [
+      [
+        1670,
+        259
+      ],
+      [
+        73,
+        1309
+      ]
+    ]
+  },
+  "kata_paling_negatif": [
+    [
+      "tidak",
+      6.93
+    ],
+    [
+      "buruk",
+      6.17
+    ],
+    [
+      "jelek",
+      5.88
+    ],
+    [
+      "parah",
+      5.61
+    ],
+    [
+      "kecewa",
+      4.79
+    ],
+    [
+      "mulu",
+      4.57
+    ],
+    [
+      "payah",
+      4.43
+    ],
+    [
+      "potongannya",
+      4.17
+    ],
+    [
+      "ribet",
+      4.15
+    ],
+    [
+      "lambat",
+      4.13
+    ],
+    [
+      "aneh",
+      3.95
+    ],
+    [
+      "gagal",
+      3.79
+    ],
+    [
+      "potongan",
+      3.75
+    ],
+    [
+      "error",
+      3.65
+    ],
+    [
+      "kebanyakan",
+      3.65
+    ],
+    [
+      "kali",
+      3.61
+    ],
+    [
+      "lama",
+      3.59
+    ],
+    [
+      "sering",
+      3.57
+    ],
+    [
+      "aplikasi",
+      3.51
+    ],
+    [
+      "malah",
+      3.5
+    ],
+    [
+      "harus",
+      3.47
+    ],
+    [
+      "jelas",
+      3.45
+    ],
+    [
+      "susah",
+      3.41
+    ],
+    [
+      "busuk",
+      3.38
+    ],
+    [
+      "padahal",
+      3.28
+    ]
+  ],
+  "kata_paling_positif": [
+    [
+      "mudah",
+      -6.35
+    ],
+    [
+      "tidak ribet",
+      -6.16
+    ],
+    [
+      "cepat",
+      -4.77
+    ],
+    [
+      "keren",
+      -4.44
+    ],
+    [
+      "mantap",
+      -4.02
+    ],
+    [
+      "terima",
+      -4.0
+    ],
+    [
+      "good",
+      -3.99
+    ],
+    [
+      "bagus banget",
+      -3.83
+    ],
+    [
+      "terima kasih",
+      -3.83
+    ],
+    [
+      "ok",
+      -3.7
+    ],
+    [
+      "nice",
+      -3.58
+    ],
+    [
+      "mempermudah",
+      -3.46
+    ],
+    [
+      "lancar",
+      -3.43
+    ],
+    [
+      "terbaik",
+      -3.39
+    ],
+    [
+      "alhamdulillah",
+      -3.38
+    ],
+    [
+      "memudahkan",
+      -3.32
+    ],
+    [
+      "memuaskan",
+      -3.26
+    ],
+    [
+      "best",
+      -3.25
+    ],
+    [
+      "bagus",
+      -3.21
+    ],
+    [
+      "bagus sekali",
+      -3.17
+    ],
+    [
+      "oke",
+      -3.1
+    ],
+    [
+      "membantu",
+      -3.1
+    ],
+    [
+      "mantaf",
+      -2.92
+    ],
+    [
+      "saya suka",
+      -2.89
+    ],
+    [
+      "sudah bisa",
+      -2.84
+    ]
+  ]
+}

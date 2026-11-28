@@ -1,0 +1,17 @@
+# Lingkungan Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data mentah tidak diunggah ke GitHub (besar dan berisi teks pengguna).
+# Orang lain bisa membuatnya ulang dengan src/scrape_reviews.py
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Lain-lain
+.DS_Store
+.env
